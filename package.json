@@ -1,0 +1,29 @@
+{
+  "name": "burn-note",
+  "version": "1.0.0",
+  "description": "One-time, self-expiring secret links backed by a 1Claw vault",
+  "scripts": {
+    "test": "node --test test/burn-note.test.ts",
+    "smoke": "ONECLAW_SMOKE=1 node --env-file=.env --test test/smoke.test.ts",
+    "burn-note": "node --env-file=.env src/burn-note.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AndreiCeap/burn-note.git"
+  },
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AndreiCeap/burn-note/issues"
+  },
+  "homepage": "https://github.com/AndreiCeap/burn-note#readme",
+  "dependencies": {
+    "@1claw/sdk": "^0.63.7"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "bin": {
+    "burn-note": "src/burn-note.ts"
+  }
+}

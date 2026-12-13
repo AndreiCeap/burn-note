@@ -4,6 +4,8 @@
 sharing API hands out a link that allows **one view** and **expires in an hour**. On the second open, 1Claw itself refuses.
 Nothing is pasted into Slack, nothing lingers in chat history, and the recipient needs no account.
 
+![burn-note demo: a one-view link is sent, opened once, then refused by 1Claw](docs/demo.gif)
+
 ```
 $ echo "db-pass: correct-horse-battery" | burn-note send --ttl 1h
 Link (1 view, expires 2026-11-30T18:16:51.118Z):

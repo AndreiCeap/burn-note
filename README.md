@@ -1,6 +1,6 @@
 # burn-note
 
-_Mission Impossible for passwords: this link will self-destruct after one read._
+> **Threat:** a password pasted in chat stays readable forever. **Result:** a 1Claw share that opens once, then 1Claw itself refuses.
 
 **Send a password as a link that works once.** The secret goes into a [1Claw](https://1claw.co) vault, and 1Claw's
 sharing API hands out a link that allows **one view** and **expires in an hour**. On the second open, 1Claw itself refuses.

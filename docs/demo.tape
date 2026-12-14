@@ -5,12 +5,14 @@ Output docs/demo.gif
 Set Shell bash
 Set Width 1280
 Set Height 720
-Set FontSize 16
+Set FontSize 20
+Set Theme "Dracula"
+Set WindowBar Colorful
 Set Padding 20
 Set TypingSpeed 25ms
 
 Hide
-Type "export PS1='> ' && clear" Enter
+Type "export PS1='andrei ~ ' && clear" Enter
 Show
 
 Type "# burn-note: send a password as a link that works once, backed by a 1Claw vault share" Enter

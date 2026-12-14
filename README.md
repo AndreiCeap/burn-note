@@ -1,5 +1,7 @@
 # burn-note
 
+_Mission Impossible for passwords: this link will self-destruct after one read._
+
 **Send a password as a link that works once.** The secret goes into a [1Claw](https://1claw.co) vault, and 1Claw's
 sharing API hands out a link that allows **one view** and **expires in an hour**. On the second open, 1Claw itself refuses.
 Nothing is pasted into Slack, nothing lingers in chat history, and the recipient needs no account.
